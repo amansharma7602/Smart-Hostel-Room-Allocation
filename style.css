@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    background-color: #007bff ;
+    color: rgb(43, 255, 0);
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.card {
+    background: rgb(132, 22, 142);
+    padding: 15px;
+    margin: 15px auto;
+    width: 60%;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+
+
+input {
+    display: block;
+    margin: 8px 0;
+    padding: 6px;
+    width: 95%;
+}
+
+button {
+    padding: 8px 15px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+.output {
+    background: #e8f0fe;
+}
+
+.room {
+    border-bottom: 1px solid #ccc;
+    padding: 5px 0;
+}
